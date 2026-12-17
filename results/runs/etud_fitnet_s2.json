@@ -1,0 +1,217 @@
+{
+ "nom": "etud_fitnet_s2",
+ "role": "etud",
+ "methode": "fitnet",
+ "seed": 2,
+ "epochs": 40,
+ "params": 38602,
+ "acc_test": 0.8269000053405762,
+ "accord_prof": 0.8439000248908997,
+ "duree_s": 4122.4,
+ "historique": [
+  {
+   "epoque": 1,
+   "perte": 12.83864,
+   "secondes": 102.6
+  },
+  {
+   "epoque": 2,
+   "perte": 8.05343,
+   "secondes": 204.8
+  },
+  {
+   "epoque": 3,
+   "perte": 6.78338,
+   "secondes": 307.3
+  },
+  {
+   "epoque": 4,
+   "perte": 6.37023,
+   "secondes": 401.7
+  },
+  {
+   "epoque": 5,
+   "perte": 5.84182,
+   "secondes": 509.9
+  },
+  {
+   "epoque": 6,
+   "perte": 5.70595,
+   "secondes": 616.3
+  },
+  {
+   "epoque": 7,
+   "perte": 5.59757,
+   "secondes": 722.6
+  },
+  {
+   "epoque": 8,
+   "perte": 5.54997,
+   "secondes": 829.6
+  },
+  {
+   "epoque": 9,
+   "perte": 5.50241,
+   "secondes": 936.2
+  },
+  {
+   "epoque": 10,
+   "perte": 5.45369,
+   "secondes": 1043.9,
+   "acc_test": 0.6596999764442444
+  },
+  {
+   "epoque": 11,
+   "perte": 5.42982,
+   "secondes": 1159.2
+  },
+  {
+   "epoque": 12,
+   "perte": 5.3928,
+   "secondes": 1266.6
+  },
+  {
+   "epoque": 13,
+   "perte": 5.3716,
+   "secondes": 1374.1
+  },
+  {
+   "epoque": 14,
+   "perte": 5.34161,
+   "secondes": 1481.1
+  },
+  {
+   "epoque": 15,
+   "perte": 5.32147,
+   "secondes": 1588.6
+  },
+  {
+   "epoque": 16,
+   "perte": 5.28874,
+   "secondes": 1696.1
+  },
+  {
+   "epoque": 17,
+   "perte": 5.27334,
+   "secondes": 1803.6
+  },
+  {
+   "epoque": 18,
+   "perte": 5.25185,
+   "secondes": 1910.2
+  },
+  {
+   "epoque": 19,
+   "perte": 5.23649,
+   "secondes": 2017.5
+  },
+  {
+   "epoque": 20,
+   "perte": 5.22605,
+   "secondes": 2126.3,
+   "acc_test": 0.7796000242233276
+  },
+  {
+   "epoque": 21,
+   "perte": 5.20578,
+   "secondes": 2235.2
+  },
+  {
+   "epoque": 22,
+   "perte": 5.18579,
+   "secondes": 2330.9
+  },
+  {
+   "epoque": 23,
+   "perte": 5.1694,
+   "secondes": 2428.2
+  },
+  {
+   "epoque": 24,
+   "perte": 5.1511,
+   "secondes": 2525.8
+  },
+  {
+   "epoque": 25,
+   "perte": 5.1326,
+   "secondes": 2623.7
+  },
+  {
+   "epoque": 26,
+   "perte": 5.11613,
+   "secondes": 2720.7
+  },
+  {
+   "epoque": 27,
+   "perte": 5.1009,
+   "secondes": 2817.4
+  },
+  {
+   "epoque": 28,
+   "perte": 5.07996,
+   "secondes": 2913.8
+  },
+  {
+   "epoque": 29,
+   "perte": 5.06825,
+   "secondes": 3010.1
+  },
+  {
+   "epoque": 30,
+   "perte": 5.05058,
+   "secondes": 3106.7,
+   "acc_test": 0.8118000030517578
+  },
+  {
+   "epoque": 31,
+   "perte": 5.034,
+   "secondes": 3208.7
+  },
+  {
+   "epoque": 32,
+   "perte": 5.01652,
+   "secondes": 3305.1
+  },
+  {
+   "epoque": 33,
+   "perte": 5.00455,
+   "secondes": 3401.5
+  },
+  {
+   "epoque": 34,
+   "perte": 4.99442,
+   "secondes": 3497.3
+  },
+  {
+   "epoque": 35,
+   "perte": 4.97909,
+   "secondes": 3592.2
+  },
+  {
+   "epoque": 36,
+   "perte": 4.97461,
+   "secondes": 3686.8
+  },
+  {
+   "epoque": 37,
+   "perte": 4.96566,
+   "secondes": 3782.7
+  },
+  {
+   "epoque": 38,
+   "perte": 4.95292,
+   "secondes": 3880.0
+  },
+  {
+   "epoque": 39,
+   "perte": 4.95144,
+   "secondes": 3976.5
+  },
+  {
+   "epoque": 40,
+   "perte": 4.94386,
+   "secondes": 4072.6,
+   "acc_test": 0.8269000053405762
+  }
+ ]
+}
